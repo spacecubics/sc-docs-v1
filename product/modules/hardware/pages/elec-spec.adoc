@@ -69,13 +69,13 @@ include::partial$link-attributes.adoc[]
 
 [cols="2,^2,^1,^1,^1,^1,3",options="header"]
 |===
-| Item | Symbol | Min | Typ | Max | Units | Conditions / Notes
+| Item | Symbol | Min | Typ | Max | Units <| Conditions / Notes
 
 .6+| Output voltage from B to B connector
-^| VDD_1V2_OUT | 1.164 | 1.2 | 1.236 | V |
-^| VDD_1V8_OUT | 1.746 | 1.8 | 1.854 | V |
-^| VDD_3V3_OUT | 3.201 | 3.3 | 3.399 | V |
-^| VCCO_500_501_OUT | 1.746 | 1.8 | 1.854 | V |
-^| VCCO_503_OUT | 1.746 | 1.8 | 1.854 | V |
-^| M2GL_VDDI4_OUT | 1.746 | 1.8 | 1.854 | V |
+^| VDD_1V2_OUT | 1.164 | 1.2 | 1.236 | V <| Iout_max = 300mA
+^| VDD_1V8_OUT | 1.746 | 1.8 | 1.854 | V <| Iout_max = 300mA
+^| VDD_3V3_OUT | 3.201 | 3.3 | 3.399 | V <| Iout_max = 1000mA
+^| VCCO_500_501_OUT | 1.746 | 1.8 | 1.854 | V <| Iout_max = 300mA
+^| VCCO_503_OUT | 1.746 | 1.8 | 1.854 | V <| Iout_max = 100mA
+^| M2GL_VDDI4_OUT | 1.746 | 1.8 | 1.854 | V <| Iout_max = 100mA
 |===
